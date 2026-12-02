@@ -1,0 +1,14 @@
+spark-inkling-2-small
+Copyright 2026 spark-inkling-2-small contributors
+
+This repository contains a patch to source files of TensorFold (https://github.com/ashhart/TensorFold,
+Copyright 2026 TensorFold contributors, Apache License 2.0) as extended for the Inkling 2 family by
+inkling2-sparks (https://github.com/swbiggart/inkling2-sparks, Apache License 2.0). Files changed by the patch keep
+their original license headers and are marked as modified by the patch itself.
+
+The engine built from this patch links third-party code listed in inkling2-sparks' NOTICE and
+THIRD_PARTY_NOTICES.md (NCCL, cuBLAS, xgrammar and others); none of it is included here.
+
+Model weights are not included. Thinking Machines' Inkling 2 Small
+(https://huggingface.co/thinkingmachines/Inkling-2-Small) is licensed under the Apache License 2.0.
+This project is not affiliated with or endorsed by Thinking Machines, TensorFold or inkling2-sparks.

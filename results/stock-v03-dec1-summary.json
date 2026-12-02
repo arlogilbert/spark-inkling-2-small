@@ -1,0 +1,66 @@
+{
+  "build": "stock inkling2-sparks v0.3",
+  "date": "2026-12-01",
+  "settings": {
+    "max_streams": 8,
+    "memory_reserve_gib": 4,
+    "TF_TP_ROCE_FAST": 1,
+    "TF_INK2_GRAPHS_MAX": 128
+  },
+  "c1_5rep": {
+    "prose": {
+      "decode_median": 43.5,
+      "wall_median": 42.28
+    },
+    "code": {
+      "decode_median": 62.31,
+      "wall_median": 60.22
+    }
+  },
+  "prefill_5rep": {
+    "4096": {
+      "tok_s": 2002.0,
+      "ttft_s": 2.041
+    },
+    "32768": {
+      "tok_s": 1910.3,
+      "ttft_s": 17.0901
+    },
+    "128000": {
+      "tok_s": 1460.6,
+      "ttft_s": 86.9937
+    }
+  },
+  "c2": {
+    "code": {
+      "total_tok_s": 97.5,
+      "per_user_median": 50.08
+    },
+    "prose": {
+      "total_tok_s": 61.55,
+      "per_user_median": 32.02
+    }
+  },
+  "c8": {
+    "code": {
+      "total_tok_s": 102.41
+    },
+    "prose": {
+      "total_tok_s": 100.7
+    }
+  },
+  "recall_128k": {
+    "passed": 3,
+    "total": 3
+  },
+  "api131": {
+    "passed": 125,
+    "failed": 6,
+    "total": 131
+  },
+  "aime2026_c8": {
+    "passed": 21,
+    "total": 30,
+    "timed_out_or_unfinished": 9
+  }
+}

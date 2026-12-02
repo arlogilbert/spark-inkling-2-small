@@ -1,0 +1,32 @@
+{
+  "model": "DeepSeek-V4.1-Flash-1017 (lossless)",
+  "recipe": "christopherowen/spark-ds41f tag spark-ds41f-1120",
+  "max_num_seqs": 2,
+  "c1_5rep_2026-11-20": {
+    "prose": 83.45,
+    "code": 108.25
+  },
+  "prefill_5rep_2026-11-20": {
+    "4096": 5990,
+    "32768": 9351,
+    "131072": 9896
+  },
+  "c2_2026-11-22": {
+    "total_tok_s": 119.83,
+    "per_request_range": [
+      63.75,
+      65.3
+    ],
+    "max_tokens": 256
+  },
+  "api131_2026-12-01": {
+    "passed": 102,
+    "failed": 29,
+    "total": 131
+  },
+  "aime2026_c8_2026-12-01": {
+    "passed": 28,
+    "total": 30,
+    "timed_out": 0
+  }
+}

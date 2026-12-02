@@ -1,0 +1,7 @@
+{
+  "model": "<MODEL_ID>",
+  "messages": [{"role": "user", "content": "Write a Python function that merges overlapping intervals."}],
+  "temperature": 0,
+  "max_tokens": 512,
+  "chat_template_kwargs": {"enable_thinking": false}
+}

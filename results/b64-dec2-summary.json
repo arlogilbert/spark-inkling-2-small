@@ -1,0 +1,128 @@
+{
+  "build": "64",
+  "engine_sha256": "47f11498c46b6783171a60f2bb860b44a33f6b00e8c28838378969d49bc4407d",
+  "date": "2026-12-02",
+  "settings": {
+    "tp": 4,
+    "context": 131072,
+    "max_streams": 8,
+    "TF_TP_ROCE_FAST": 1,
+    "TF_INK2_GRAPHS_MAX": 128,
+    "TF_INK2_DSPARK_FP8": "all",
+    "TF_INK2_ABORT_BELOW": 0,
+    "TF_INK2_XOVERLAP_SPLIT": 10,
+    "NCCL_NCHANNELS": 4
+  },
+  "one_user_decode_3prompt": {
+    "code": {
+      "median": 93.74,
+      "per_prompt": [
+        75.63,
+        93.74,
+        95.4
+      ]
+    },
+    "prose": {
+      "median": 53.14,
+      "per_prompt": [
+        50.41,
+        53.14,
+        53.53
+      ]
+    }
+  },
+  "c1_5rep": {
+    "code": {
+      "decode_median": 80.08,
+      "wall_median": 76.93,
+      "ttft_median_s": 0.2701
+    },
+    "prose": {
+      "decode_median": 54.1,
+      "wall_median": 52.51,
+      "ttft_median_s": 0.3036
+    }
+  },
+  "prefill_single_run": {
+    "4096": {
+      "prompt_tokens": 3990,
+      "ttft_s": 0.9762,
+      "tok_s": 4087.3,
+      "cached_tokens": 12
+    },
+    "32768": {
+      "prompt_tokens": 31882,
+      "ttft_s": 5.8126,
+      "tok_s": 5485.0,
+      "cached_tokens": 12
+    },
+    "128000": {
+      "prompt_tokens": 124081,
+      "ttft_s": 24.9098,
+      "tok_s": 4981.2,
+      "cached_tokens": 12
+    }
+  },
+  "c2": {
+    "code": {
+      "total_tok_s": 106.18,
+      "per_user_median": 58.05,
+      "per_user_min": 53.09,
+      "per_user_max": 63.01
+    },
+    "prose": {
+      "total_tok_s": 79.65,
+      "per_user_median": 40.42
+    }
+  },
+  "c8": {
+    "code": {
+      "total_tok_s": 122.81,
+      "per_user_median": 18.48,
+      "ttft_median_s": 1.7966
+    },
+    "prose": {
+      "total_tok_s": 111.55,
+      "per_user_median": 14.57,
+      "ttft_median_s": 2.0759
+    }
+  },
+  "needle_108k": {
+    "passed": true,
+    "prompt_tokens": 114111,
+    "prefill_tok_s": 5018.4
+  },
+  "recall_128k": {
+    "passed": 2,
+    "total": 3,
+    "miss": "beginning (10%), empty reply"
+  },
+  "recall_128k_retest": {
+    "passed": 15,
+    "total": 15,
+    "cold_rounds": 1,
+    "cached_rounds": 4
+  },
+  "api131": {
+    "passed": 125,
+    "failed": 6,
+    "total": 131
+  },
+  "aime2026_c8": {
+    "passed": 27,
+    "total": 30,
+    "timed_out": 2,
+    "length_capped": 1,
+    "completion_tokens": 256413,
+    "wall_s": 2289.91
+  },
+  "vision": {
+    "passed": true,
+    "reply": "Red, green, blue."
+  },
+  "earlier_single_run_peak_prefill": {
+    "4096": 4115,
+    "32768": 5601,
+    "128000": 5014
+  }
+}

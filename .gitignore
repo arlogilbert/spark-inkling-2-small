@@ -1,0 +1,8 @@
+runs/
+build/
+*.safetensors
+*.part
+__pycache__/
+*.pyc
+.env
+my-sparks*.conf
