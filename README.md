@@ -300,8 +300,8 @@ The 131 API checks and AIME 2026 runs use separate harnesses we did not package 
   drafting ideas.
 - [christopherowen/spark-ds41f](https://github.com/christopherowen/spark-ds41f) for the DeepSeek V4.1 Flash recipe
   we compared against.
-- [NCCL](https://github.com/NVIDIA/nccl), [xgrammar](https://github.com/mlc-ai/xgrammar) and
-  [NVIDIA's DGX Spark playbooks](https://github.com/NVIDIA/dgx-spark-playbooks).
+- [NCCL](https://github.com/NVIDIA/nccl) and [xgrammar](https://github.com/mlc-ai/xgrammar), which the engine
+  build uses.
 
 ## License
 
